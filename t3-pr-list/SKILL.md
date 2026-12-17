@@ -1,5 +1,5 @@
 ---
-name: pr-list
+name: t3-pr-list
 description: Emit a table of open PRS
 ---
 

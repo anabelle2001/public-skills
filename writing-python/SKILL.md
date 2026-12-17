@@ -1,5 +1,5 @@
 ---
-name: Writing Python
+name: writing-python
 description: Write or revise Python scripts, CLIs, packages, and analysis code using Anabelle's Python tooling preferences.
 ---
 

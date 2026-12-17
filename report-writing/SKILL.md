@@ -1,5 +1,5 @@
 ---
-name: Report writing
+name: report-writing
 description: Create or revise self-contained Markdown, Python, Make and Pandoc PDF report directories; use for scientific or technical reports with generated figures.
 ---
 

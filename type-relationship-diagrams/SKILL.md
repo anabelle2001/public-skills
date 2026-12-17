@@ -1,5 +1,5 @@
 ---
-name: Type relationship diagrams
+name: type-relationship-diagrams
 description: Draw Python type relationships in D2 using ELK and SQL-table rows; use for attribute and return-type diagrams, callable notation, or checking connector crossings.
 ---
 
